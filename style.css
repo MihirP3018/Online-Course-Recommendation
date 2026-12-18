@@ -1,0 +1,343 @@
+/* MAIN CONTENT SPACING */
+[data-testid="stMainBlockContainer"],
+.block-container {
+    padding-top: 5rem !important;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* HOME PAGE HERO */
+.hero {
+    background: linear-gradient(135deg, #312e81, #6366f1);
+    padding: 35px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #e0e7ff;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* COURSE CARDS */
+.course-card {
+    background-color: rgba(99, 102, 241, 0.06);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-left: 5px solid #6366f1;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 18px;
+    transition: all 0.2s ease;
+}
+
+.course-card:hover {
+    border-color: #6366f1;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.12);
+    transform: translateY(-2px);
+}
+
+.course-card h3 {
+    margin-top: 8px;
+    margin-bottom: 14px;
+    font-size: 22px;
+}
+
+.course-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.course-rank {
+    color: #818cf8;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.course-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.detail-box {
+    background-color: rgba(99, 102, 241, 0.07);
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.detail-label {
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 5px;
+}
+
+.detail-value {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+/* PROGRESS BARS */
+.progress-track {
+    width: 100%;
+    height: 7px;
+    background-color: rgba(128, 128, 128, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4f46e5, #818cf8);
+    border-radius: 10px;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    min-height: 45px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #4338ca;
+    color: white;
+}
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    padding: 18px;
+    border-radius: 12px;
+}
+
+/* MAIN FOOTER */
+.footer {
+    text-align: center;
+    opacity: 0.7;
+    font-size: 13px;
+    padding: 20px;
+}
+
+/* AUTO SCROLL */
+#recommendation-results {scroll-margin-top: 80px;}
+
+/* COMPACT SIDEBAR */
+[data-testid="stSidebarHeader"] {
+    padding: 0.25rem 0.75rem !important;
+    min-height: 2.25rem !important;
+    height: auto !important;
+}
+
+[data-testid="stSidebarUserContent"] {
+    padding-top: 0.25rem !important;
+    padding-bottom: 0.5rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stVerticalBlock"] {
+    gap: 0.4rem !important;
+}
+
+[data-testid="stSidebar"]
+[data-testid="stHtml"] {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* SIDEBAR BRAND */
+.sidebar-brand {
+    padding: 4px 0 10px 0;
+    margin: 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.sidebar-brand-title {
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0 0 5px 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+}
+
+.sidebar-brand-subtitle {
+    font-size: 12px;
+    line-height: 1.5;
+    opacity: 0.75;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar-separator {
+    height: 1px;
+    background: rgba(128, 128, 128, 0.25);
+    margin: 4px 0 10px 0;
+}
+
+/* DEVELOPER PROFILE SECTION */
+.sidebar-developer {
+    padding: 4px 0;
+    margin: 0;
+}
+
+.developer-section-title {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #818cf8;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.developer-name {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 3px;
+}
+
+.developer-role {
+    font-size: 12px;
+    opacity: 0.75;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+/* SOCIAL PROFILE BUTTONS */
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    margin-bottom: 9px;
+    border-radius: 10px;
+    text-decoration: none !important;
+    color: #ffffff !important;
+    transition: all 0.2s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+    text-decoration: none !important;
+    color: #ffffff !important;
+}
+
+/* GITHUB PROFILE BUTTON */
+.github-link {
+    background: #303036;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+}
+
+.github-link:hover {
+    background: #41414a;
+    border-color: #818cf8;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.15);
+}
+
+/* LINKEDIN PROFILE BUTTON */
+.linkedin-link {
+    background: #0a66c2;
+    border: 1px solid #0a66c2;
+}
+
+.linkedin-link:hover {
+    background: #0957a5;
+    border-color: #60a5fa;
+    box-shadow: 0 4px 12px rgba(10, 102, 194, 0.20);
+}
+
+/* SOCIAL ICONS AND CONTENT */
+.social-icon {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon svg {
+    width: 23px;
+    height: 23px;
+    fill: currentColor;
+}
+
+.social-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.social-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.social-description {
+    font-size: 11px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 2px;
+}
+
+.social-arrow {
+    font-size: 17px;
+    opacity: 0.8;
+    flex-shrink: 0;
+}
+
+/* SIDEBAR MODEL STATUS */
+.sidebar-status {
+    background: rgba(34, 197, 94, 0.10);
+    border: 1px solid rgba(34, 197, 94, 0.20);
+    color: #22c55e;
+    padding: 8px 6px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* SIDEBAR FOOTER */
+.sidebar-footer {
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.5;
+    opacity: 0.7;
+    padding: 10px 0 2px 0;
+    margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .hero {padding: 22px;}
+    .hero h1 {font-size: 28px;}
+    .course-card {padding: 16px;}
+    .course-details {grid-template-columns: 1fr;}
+    .sidebar-brand-title {font-size: 21px;}
+    .developer-name {font-size: 17px;}
+}
